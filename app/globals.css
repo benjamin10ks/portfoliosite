@@ -3,11 +3,19 @@
 @tailwind utilities;
 
 :root {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+  --bg: 10 12 16;
+  --surface: 18 21 27;
+  --line: 38 43 52;
+  --fg: 230 233 238;
+  --muted: 140 148 160;
+  --accent: 94 234 212;
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+::selection {
+  background: rgb(var(--accent) / 0.3);
 }
